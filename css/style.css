@@ -10,4 +10,56 @@
   max-width: 1440px;
   margin: 0 auto;
   font-family: cursive;
+  margin-top: 30px;
 }
+/* abbos start */
+.shadow_team{
+  display: flex;
+  justify-content: space-between;
+}
+.shadow_team{
+  font-size: 15px;
+  color: #5C5C5C;
+}
+.wrapper_shadow{
+  display: flex;
+  width: 400px;
+  align-items: center;
+  gap: 22px;
+}
+.shadow_btn{
+  display: flex;
+  gap: 22px;
+  align-items: center;
+}
+
+.shadow_btnn{
+width: 119px;
+height: 39px;
+color: #fff;
+border-radius: 50px;
+background-color: #000;
+border: none;
+}
+/* abbos end */
+.line{
+  width: 1440px;
+  height: 1px;
+  background-color: #1616161A;
+  margin-top: 12px;
+}
+/*  muhammadbobur start  */
+    /*  muhammadbobur end  */
+    /*  ikromjon start  */
+    /* ikromjon end  */
+    /*  asadbek start  */
+    /*  asadbek end  */
+    /*  alisher start  */
+    /*  alisher end  */
+      /*  qobiljon start  */
+    /*  qobiljon end  */
+       /*  bilolhon start  */
+    /*  bilolhon end  */
+        /*  alisher start  */
+      /*  atif  */
+       /*  atif  */
